@@ -1,0 +1,25 @@
+{
+  "name": "ClinicFlow — Mellanie Healthcare Sdn Bhd",
+  "short_name": "ClinicFlow",
+  "description": "Private multi-branch corporate panel billing, TPA accounting, payment reconciliation & A4 document studio.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#091411",
+  "theme_color": "#091411",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
